@@ -1,0 +1,348 @@
+/* ================================
+GLOBAL
+================================ */
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+background:#0a0a0a;
+color:#ffffff;
+font-family:"Inter",sans-serif;
+line-height:1.6;
+}
+
+
+/* ================================
+NAVBAR
+================================ */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 60px;
+border-bottom:1px solid #1b1b1b;
+}
+
+.logo{
+color:#00FFA3;
+font-weight:700;
+letter-spacing:1px;
+}
+
+.nav-links{
+display:flex;
+gap:35px;
+}
+
+.nav-links a{
+color:#9a9a9a;
+text-decoration:none;
+font-size:14px;
+transition:0.2s;
+}
+
+.nav-links a:hover{
+color:#00FFA3;
+}
+
+.primary-btn{
+background:#00FFA3;
+color:black;
+border:none;
+padding:12px 26px;
+border-radius:8px;
+font-weight:600;
+cursor:pointer;
+transition:0.2s;
+}
+
+.primary-btn:hover{
+background:#00cc85;
+}
+
+
+/* ================================
+MAIN CONTAINER
+================================ */
+
+.container{
+max-width:1200px;
+margin:auto;
+padding:60px 20px;
+}
+
+
+/* ================================
+HERO
+================================ */
+
+.hero{
+text-align:center;
+margin-bottom:35px;
+}
+
+.hero h1{
+font-size:48px;
+font-weight:700;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#9a9a9a;
+font-size:18px;
+}
+
+
+/* ================================
+SEARCH BAR
+================================ */
+
+.search-container{
+display:flex;
+justify-content:center;
+align-items:center;
+gap:16px;
+margin-top:30px;
+}
+
+#symbolInput{
+background:#111;
+border:1px solid #2a2a2a;
+border-radius:8px;
+padding:14px 18px;
+color:#ffffff;
+font-size:16px;
+width:320px;
+outline:none;
+transition:0.2s;
+}
+
+#symbolInput::placeholder{
+color:#888;
+}
+
+#symbolInput:focus{
+border-color:#00FFA3;
+box-shadow:0 0 0 1px #00FFA3;
+}
+
+
+/* ================================
+LOADING
+================================ */
+
+.loading{
+text-align:center;
+margin-top:20px;
+}
+
+.spinner{
+width:28px;
+height:28px;
+border:3px solid #222;
+border-top:3px solid #00FFA3;
+border-radius:50%;
+margin:auto;
+animation:spin 1s linear infinite;
+margin-bottom:10px;
+}
+
+@keyframes spin{
+0%{transform:rotate(0deg);}
+100%{transform:rotate(360deg);}
+}
+
+.hidden{
+display:none;
+}
+
+
+/* ================================
+DASHBOARD GRID
+================================ */
+
+.dashboard-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:24px;
+margin-top:40px;
+}
+
+
+/* ================================
+CARDS
+================================ */
+
+.card{
+background:#111;
+border:1px solid rgba(255,255,255,0.05);
+border-radius:14px;
+padding:24px;
+box-shadow:0 8px 25px rgba(0,0,0,0.6);
+transition:0.25s ease;
+}
+
+.card:hover{
+border-color:#00FFA3;
+transform:translateY(-2px);
+}
+
+.card h3{
+font-size:13px;
+letter-spacing:1px;
+color:#888;
+margin-bottom:12px;
+text-transform:uppercase;
+}
+
+
+/* ================================
+PREDICTION CARD
+================================ */
+
+.prediction-display{
+display:flex;
+align-items:center;
+gap:18px;
+}
+
+.prediction-icon{
+font-size:28px;
+color:#aaa;
+}
+
+.prediction-value{
+font-size:28px;
+font-weight:700;
+}
+
+.buy{
+color:#00FFA3;
+}
+
+.sell{
+color:#ff4d4d;
+}
+
+.hold{
+color:#f5c04f;
+}
+
+
+/* ================================
+SIGNAL BAR
+================================ */
+
+.signal-strength{
+font-size:13px;
+color:#888;
+margin-top:5px;
+}
+
+.signal-container{
+background:#1c1c1c;
+height:8px;
+border-radius:5px;
+margin-top:6px;
+overflow:hidden;
+}
+
+#signalBar{
+height:8px;
+width:0%;
+background:#00FFA3;
+transition:width 0.4s ease;
+}
+
+
+/* ================================
+RISK METRICS
+================================ */
+
+.metrics{
+display:flex;
+flex-direction:column;
+gap:8px;
+margin-top:10px;
+}
+
+.metric{
+font-size:15px;
+color:#bbb;
+}
+
+.metric span{
+color:#ffffff;
+font-weight:600;
+margin-left:6px;
+}
+
+
+/* ================================
+REGIME
+================================ */
+
+.regime-badge{
+display:inline-block;
+background:#1c1c1c;
+padding:6px 12px;
+border-radius:6px;
+font-weight:600;
+margin-top:6px;
+}
+
+
+/* ================================
+EXPLANATION CARD
+================================ */
+
+.explanation-card{
+grid-column:1 / -1;
+border-color:#00FFA3;
+}
+
+#explanation{
+color:#bbb;
+margin-top:10px;
+}
+
+
+/* ================================
+CHART
+================================ */
+
+.chart-card{
+grid-column:1 / -1;
+height:340px;
+display:flex;
+flex-direction:column;
+}
+
+.chart-container{
+position:relative;
+height:260px;
+width:100%;
+margin-top:10px;
+}
+
+canvas{
+width:100% !important;
+height:100% !important;
+}
+
+
+/* ================================
+FOOTER
+================================ */
+
+.footer{
+text-align:center;
+margin-top:50px;
+color:#777;
+font-size:13px;
+}

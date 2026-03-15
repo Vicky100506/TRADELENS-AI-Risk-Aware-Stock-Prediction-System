@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TRADELENS AI</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<!-- Chart.js -->
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<!-- =========================
+NAVBAR
+========================= -->
+
+<nav class="navbar">
+
+<h2 class="logo">TRADELENS AI</h2>
+
+<div class="nav-links">
+<a href="#">Dashboard</a>
+<a href="#">Markets</a>
+<a href="#">Signals</a>
+<a href="#">Portfolio</a>
+</div>
+
+<button class="primary-btn">Connect</button>
+
+</nav>
+
+
+
+<!-- =========================
+MAIN CONTAINER
+========================= -->
+
+<main class="container">
+
+
+<!-- =========================
+HERO SECTION
+========================= -->
+
+<section class="hero">
+
+<h1>FASTEST WAY TO ANALYZE MARKETS</h1>
+
+<p>
+AI-powered stock prediction and risk-aware trading decisions
+</p>
+
+</section>
+
+
+
+<!-- =========================
+SEARCH SECTION
+========================= -->
+
+<section class="search-container">
+
+<input 
+id="symbolInput"
+type="text"
+placeholder="Enter stock ticker (AAPL)"
+/>
+
+<button onclick="runPrediction()" class="primary-btn">
+Analyze
+</button>
+
+</section>
+
+
+
+<!-- =========================
+LOADING SPINNER
+========================= -->
+
+<div id="loading" class="loading hidden">
+
+<div class="spinner"></div>
+
+<p>Analyzing Market...</p>
+
+</div>
+
+
+
+<!-- =========================
+DASHBOARD GRID
+========================= -->
+
+<section class="dashboard-grid">
+
+
+<!-- =========================
+PREDICTION
+========================= -->
+
+<div class="card">
+
+<h3>Prediction</h3>
+
+<div class="prediction-display">
+
+<span id="predictionIcon" class="prediction-icon">-</span>
+
+<div>
+
+<div id="predictionText" class="prediction-value">
+-
+</div>
+
+<div class="signal-strength">
+AI Signal Strength
+</div>
+
+<div class="signal-container">
+<div id="signalBar"></div>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =========================
+RISK METRICS
+========================= -->
+
+<div class="card">
+
+<h3>Risk Metrics</h3>
+
+<div class="metrics">
+
+<div class="metric">
+Volatility: <span id="volatility">-</span>
+</div>
+
+<div class="metric">
+Max Drawdown: <span id="maxdd">-</span>
+</div>
+
+<div class="metric">
+CVaR: <span id="cvar">-</span>
+</div>
+
+</div>
+
+</div>
+
+
+
+<!-- =========================
+MARKET REGIME
+========================= -->
+
+<div class="card">
+
+<h3>Market Regime</h3>
+
+<div id="regime" class="regime-badge">
+-
+</div>
+
+<p id="regimeConfidence"></p>
+
+</div>
+
+
+
+<!-- =========================
+AI EXPLANATION
+========================= -->
+
+<div class="card explanation-card">
+
+<h3>AI Explanation</h3>
+
+<p id="explanation">
+-
+</p>
+
+</div>
+
+
+
+<!-- =========================
+PRICE TREND
+========================= -->
+
+<div class="card chart-card">
+
+<h3>Price Trend</h3>
+
+<div class="chart-container">
+<canvas id="miniChart"></canvas>
+</div>
+
+</div>
+
+
+</section>
+
+</main>
+
+
+
+<!-- =========================
+FOOTER
+========================= -->
+
+<footer class="footer">
+
+<p>TRADELENS AI — Intelligent Market Insights</p>
+
+</footer>
+
+
+
+<!-- =========================
+SCRIPT
+========================= -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
